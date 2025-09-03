@@ -1,0 +1,52 @@
+body {  font-family: 'Courier New';
+        font-size: 20px;
+        font-variant: small-caps;
+        font-style: oblique
+        ;}
+h1{color:rgb(39, 35, 2);}
+p{
+    line-height: 1.6em;
+    color: rgb(104, 104, 44);
+      margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}  
+/* background untuk index */
+body.index-page {
+  background-image: url("wf\ backround.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: white;
+}
+
+/* background untuk profile */
+body.profile-page {
+  background-image: url("wf\ backround.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: white;
+}
+
+/* nav style */
+nav {
+  background-color: rgba(0,0,0,0.6);
+  padding: 10px;
+}
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #ffcc00;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* konten */
+main {
+  padding: 20px;
+}
